@@ -71,7 +71,7 @@ object WhatsAppSender {
 
         return buildString {
             if (language == AppLanguage.BANGLA) {
-                append("✅ কাজের রিপোর্ট (KajProof)\n")
+                append("✅ কাজের রিপোর্ট (Trust Agency Work Submit)\n")
                 append("👤 কর্মীর নাম: $workerName")
                 if (workerId.isNotBlank()) append(" ($workerId)")
                 append("\n")
@@ -81,7 +81,7 @@ object WhatsAppSender {
                     append("\n📝 বিবরণ: $note")
                 }
             } else {
-                append("✅ Work Proof Report (KajProof)\n")
+                append("✅ Work Proof Report (Trust Agency Work Submit)\n")
                 append("👤 Worker: $workerName")
                 if (workerId.isNotBlank()) append(" ($workerId)")
                 append("\n")

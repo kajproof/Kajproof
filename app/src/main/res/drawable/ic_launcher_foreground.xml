@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/ic_kajproof_logo_1797312202932"
+        android:drawable="@drawable/ic_trust_agency_logo"
         android:gravity="center" />
 </layer-list>

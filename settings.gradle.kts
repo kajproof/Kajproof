@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "KajProof"
+rootProject.name = "Trust Agency Work Submit"
 
 include(":app")
