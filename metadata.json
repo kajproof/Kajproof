@@ -1,0 +1,6 @@
+{
+  "name": "KajProof",
+  "description": "Quick work-proof submission app where employees capture a photo or pick screenshots of finished work and send them directly to their manager's WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,172 @@
+<resources>
+    <string name="app_name">KajProof</string>
+
+    <!-- Navigation -->
+    <string name="nav_submit_bn">কাজ জমা</string>
+    <string name="nav_submit_en">Submit</string>
+    <string name="nav_history_bn">ইতিহাস</string>
+    <string name="nav_history_en">History</string>
+    <string name="nav_settings_bn">সেটিংস</string>
+    <string name="nav_settings_en">Setup</string>
+
+    <!-- Language Toggle -->
+    <string name="lang_toggle_to_en">EN</string>
+    <string name="lang_toggle_to_bn">বাংলা</string>
+    <string name="cd_toggle_language">Switch language</string>
+
+    <!-- Top Header & Status -->
+    <string name="header_subtitle_bn">কাজের ছবি সরাসরি হোয়াটসঅ্যাপে</string>
+    <string name="header_subtitle_en">Instant work proof to WhatsApp</string>
+    <string name="sending_to_label_bn">পাঠানো হবে:</string>
+    <string name="sending_to_label_en">Sending to:</string>
+    <string name="boss_number_missing_title_bn">ম্যানেজারের হোয়াটসঅ্যাপ নম্বর সেট করুন</string>
+    <string name="boss_number_missing_title_en">Set Manager WhatsApp Number</string>
+    <string name="boss_number_missing_desc_bn">ছবি পাঠানোর আগে সেটিংস থেকে আপনার বসের হোয়াটসঅ্যাপ নম্বর যোগ করুন।</string>
+    <string name="boss_number_missing_desc_en">Add your manager\'s WhatsApp number in Setup before sending proofs.</string>
+    <string name="action_setup_now_bn">সেট করুন</string>
+    <string name="action_setup_now_en">Set Up</string>
+
+    <!-- Submit Screen -->
+    <string name="section_proof_photos_bn">১. কাজের স্ক্রিনশট বা ছবি</string>
+    <string name="section_proof_photos_en">1. Work Screenshot or Photo</string>
+    <string name="photo_limit_hint_bn">সর্বোচ্চ ৫টি ছবি</string>
+    <string name="photo_limit_hint_en">Up to 5 photos</string>
+    <string name="btn_pick_screenshot_bn">স্ক্রিনশট / গ্যালারি</string>
+    <string name="btn_pick_screenshot_en">Screenshot / Gallery</string>
+    <string name="btn_take_photo_bn">ক্যামেরা দিয়ে তুলুন</string>
+    <string name="btn_take_photo_en">Take Photo</string>
+    <string name="empty_photo_hint_bn">কাজ শেষের স্ক্রিনশট বা লাইভ ছবি এখানে যুক্ত করুন</string>
+    <string name="empty_photo_hint_en">Attach a screenshot or live photo of finished work</string>
+    <string name="btn_add_more_bn">আরো ছবি</string>
+    <string name="btn_add_more_en">Add More</string>
+    <string name="cd_remove_photo">Remove photo</string>
+    <string name="cd_work_proof_preview">Work proof photo preview</string>
+
+    <string name="section_work_details_bn">২. কাজের তথ্য</string>
+    <string name="section_work_details_en">2. Work Details</string>
+    <string name="label_worker_name_bn">কর্মীর নাম</string>
+    <string name="label_worker_name_en">Worker Name</string>
+    <string name="placeholder_worker_name_bn">যেমন: রহিম উদ্দিন</string>
+    <string name="placeholder_worker_name_en">e.g. Rahim Uddin</string>
+    <string name="label_category_bn">কাজের ধরন</string>
+    <string name="label_category_en">Work Category</string>
+    <string name="label_work_note_bn">কাজের বিবরণ (ঐচ্ছিক)</string>
+    <string name="label_work_note_en">Work Note (Optional)</string>
+    <string name="placeholder_work_note_bn">কী কাজ শেষ করলেন তা সংক্ষেপে লিখুন…</string>
+    <string name="placeholder_work_note_en">Briefly describe the completed task…</string>
+
+    <!-- Categories -->
+    <string name="cat_delivery_bn">ডেলিভারি</string>
+    <string name="cat_delivery_en">Delivery</string>
+    <string name="cat_online_bn">অনলাইন কাজ</string>
+    <string name="cat_online_en">Online Task</string>
+    <string name="cat_site_bn">সাইট / ফিল্ড</string>
+    <string name="cat_site_en">Field / Site</string>
+    <string name="cat_office_bn">অফিস কাজ</string>
+    <string name="cat_office_en">Office Work</string>
+    <string name="cat_shop_bn">দোকান / সেলস</string>
+    <string name="cat_shop_en">Shop / Sales</string>
+    <string name="cat_other_bn">অন্যান্য</string>
+    <string name="cat_other_en">Other</string>
+
+    <!-- Submit CTA -->
+    <string name="btn_send_whatsapp_bn">হোয়াটসঅ্যাপে পাঠান</string>
+    <string name="btn_send_whatsapp_en">Send to WhatsApp</string>
+    <string name="btn_clear_form_bn">মুছুন</string>
+    <string name="btn_clear_form_en">Clear</string>
+    <string name="timestamp_auto_hint_bn">বর্তমান তারিখ ও সময় স্বয়ংক্রিয়ভাবে যুক্ত হবে</string>
+    <string name="timestamp_auto_hint_en">Current date &amp; time will be attached automatically</string>
+
+    <!-- Validation & Feedback -->
+    <string name="err_no_photo_bn">আগে কাজের অন্তত একটি স্ক্রিনশট বা ছবি যুক্ত করুন।</string>
+    <string name="err_no_photo_en">Please attach at least one screenshot or photo first.</string>
+    <string name="err_no_worker_name_bn">দয়া করে কর্মীর নাম লিখুন।</string>
+    <string name="err_no_worker_name_en">Please enter the worker\'s name.</string>
+    <string name="err_no_boss_number_bn">ম্যানেজারের হোয়াটসঅ্যাপ নম্বর সেট করা নেই। সেটিংস থেকে সেট করুন।</string>
+    <string name="err_no_boss_number_en">Manager\'s WhatsApp number is not set. Please configure it in Setup.</string>
+    <string name="msg_sent_success_bn">হোয়াটসঅ্যাপে খোলা হয়েছে এবং ইতিহাসে সংরক্ষিত হয়েছে!</string>
+    <string name="msg_sent_success_en">Opened in WhatsApp and saved to history!</string>
+    <string name="msg_camera_unavailable_bn">এই ডিভাইসে ক্যামেরা অ্যাপ পাওয়া যায়নি।</string>
+    <string name="msg_camera_unavailable_en">No camera app found on this device.</string>
+
+    <!-- WhatsApp Fallback Dialog -->
+    <string name="dialog_wa_missing_title_bn">হোয়াটসঅ্যাপ ইনস্টল নেই</string>
+    <string name="dialog_wa_missing_title_en">WhatsApp Not Installed</string>
+    <string name="dialog_wa_missing_body_bn">এই ফোনে WhatsApp বা WhatsApp Business পাওয়া যায়নি। আপনি চাইলে অন্য অ্যাপ দিয়ে ছবি শেয়ার করতে পারেন অথবা WhatsApp Web খুলতে পারেন।</string>
+    <string name="dialog_wa_missing_body_en">WhatsApp or WhatsApp Business was not found on this device. You can share via another app or open WhatsApp Web instead.</string>
+    <string name="action_share_other_bn">অন্য অ্যাপে শেয়ার</string>
+    <string name="action_share_other_en">Share via App</string>
+    <string name="action_open_wa_web_bn">WhatsApp Web</string>
+    <string name="action_open_wa_web_en">WhatsApp Web</string>
+    <string name="action_close_bn">বন্ধ করুন</string>
+    <string name="action_close_en">Close</string>
+
+    <!-- History Screen -->
+    <string name="history_title_bn">পাঠানো কাজের ইতিহাস</string>
+    <string name="history_title_en">Sent Work Proofs</string>
+    <string name="history_today_count_bn">আজ পাঠানো হয়েছে</string>
+    <string name="history_today_count_en">Sent Today</string>
+    <string name="history_total_count_bn">মোট জমা</string>
+    <string name="history_total_count_en">Total Proofs</string>
+    <string name="history_empty_title_bn">এখনো কোনো কাজ পাঠানো হয়নি</string>
+    <string name="history_empty_title_en">No Work Proofs Sent Yet</string>
+    <string name="history_empty_desc_bn">কাজ শেষে স্ক্রিনশট বা ছবি পাঠালে এখানে আপনার সব রিপোর্ট জমা থাকবে।</string>
+    <string name="history_empty_desc_en">Your submitted work photos and screenshots will appear here for quick resend.</string>
+    <string name="action_resend_bn">আবার পাঠান</string>
+    <string name="action_resend_en">Resend</string>
+    <string name="cd_delete_submission">Delete submission</string>
+    <string name="cd_empty_history_art">Work proof submission illustration</string>
+    <string name="photo_count_suffix_bn">টি ছবি</string>
+    <string name="photo_count_suffix_en">photos</string>
+    <string name="photo_single_suffix_bn">১টি ছবি</string>
+    <string name="photo_single_suffix_en">1 photo</string>
+
+    <!-- Settings / Boss Setup Screen -->
+    <string name="settings_title_bn">বস ও কর্মী সেটআপ</string>
+    <string name="settings_title_en">Manager &amp; Worker Setup</string>
+    <string name="section_boss_config_bn">ম্যানেজার / বসের হোয়াটসঅ্যাপ</string>
+    <string name="section_boss_config_en">Manager / Boss WhatsApp</string>
+    <string name="label_boss_name_bn">বস / কোম্পানির নাম</string>
+    <string name="label_boss_name_en">Manager / Company Name</string>
+    <string name="placeholder_boss_name_bn">যেমন: মিস্টার করিম (ম্যানেজার)</string>
+    <string name="placeholder_boss_name_en">e.g. Mr. Karim (Manager)</string>
+    <string name="label_boss_phone_bn">বসের হোয়াটসঅ্যাপ নম্বর (কান্ট্রি কোডসহ)</string>
+    <string name="label_boss_phone_en">Boss WhatsApp Number (with country code)</string>
+    <string name="placeholder_boss_phone_bn">+8801712345678</string>
+    <string name="phone_helper_bn">বাংলাদেশের জন্য +880 দিয়ে শুরু করুন (যেমন: +88017XXXXXXXX)</string>
+    <string name="phone_helper_en">Include country code, e.g. +88017XXXXXXXX for Bangladesh</string>
+    <string name="label_wa_app_choice_bn">হোয়াটসঅ্যাপ অ্যাপ নির্বাচন</string>
+    <string name="label_wa_app_choice_en">Preferred WhatsApp App</string>
+    <string name="wa_pref_auto_bn">অটো</string>
+    <string name="wa_pref_auto_en">Auto</string>
+    <string name="wa_pref_personal_bn">WhatsApp</string>
+    <string name="wa_pref_personal_en">WhatsApp</string>
+    <string name="wa_pref_business_bn">Business</string>
+    <string name="wa_pref_business_en">Business</string>
+    <string name="label_manager_pin_bn">ম্যানেজার পিন লক (ঐচ্ছিক ৪ সংখ্যা)</string>
+    <string name="label_manager_pin_en">Manager PIN Lock (Optional 4 digits)</string>
+    <string name="pin_helper_bn">পিন দিলে কর্মীরা ভুল করে বসের নম্বর বদলাতে পারবে না।</string>
+    <string name="pin_helper_en">Prevents workers from accidentally editing the boss\'s number.</string>
+    <string name="pin_locked_banner_bn">বসের নম্বর পিন দিয়ে লক করা আছে</string>
+    <string name="pin_locked_banner_en">Boss number is locked with Manager PIN</string>
+    <string name="btn_unlock_bn">আনলক করুন</string>
+    <string name="btn_unlock_en">Unlock</string>
+    <string name="dialog_unlock_title_bn">ম্যানেজার পিন দিন</string>
+    <string name="dialog_unlock_title_en">Enter Manager PIN</string>
+    <string name="err_wrong_pin_bn">ভুল পিন! আবার চেষ্টা করুন।</string>
+    <string name="err_wrong_pin_en">Incorrect PIN. Try again.</string>
+
+    <string name="section_worker_profile_bn">কর্মীর ডিফল্ট তথ্য</string>
+    <string name="section_worker_profile_en">Default Worker Profile</string>
+    <string name="label_worker_id_bn">কর্মী আইডি / পদবি (ঐচ্ছিক)</string>
+    <string name="label_worker_id_en">Worker ID / Role (Optional)</string>
+    <string name="placeholder_worker_id_bn">যেমন: ডেলিভারি ম্যান #০৪</string>
+    <string name="placeholder_worker_id_en">e.g. Delivery Rider #04</string>
+
+    <string name="btn_save_settings_bn">সেটিংস সংরক্ষণ করুন</string>
+    <string name="btn_save_settings_en">Save Settings</string>
+    <string name="msg_settings_saved_bn">সেটিংস সংরক্ষণ করা হয়েছে!</string>
+    <string name="msg_settings_saved_en">Settings saved!</string>
+    <string name="err_invalid_phone_bn">সঠিক হোয়াটসঅ্যাপ নম্বর দিন (কমপক্ষে ১০ সংখ্যা)।</string>
+    <string name="err_invalid_phone_en">Please enter a valid WhatsApp number (at least 10 digits).</string>
+</resources>
